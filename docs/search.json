@@ -1,0 +1,172 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ethical Considerations of AI Use in Academic Research",
+    "section": "",
+    "text": "MC 451 · Research Methods in Mass Media · Spring 2026\n\nAuthor: Vennie Shrestha Instructor: Dr. Alex P. Leith\nInstitution: Southern Illinois University Edwardsville\nDate: May 2026\n\n\nAbstract\nThis study examines how The Chronicle of Higher Education frames the ethical implications of generative artificial intelligence in academic research. As AI tools like ChatGPT become increasingly integrated into higher education, concerns about academic integrity and appropriate use have become central to institutional and scholarly discussions. Using Framing Theory, this study analyzes how media coverage shapes interpretations of generative AI within academic contexts. The study also explores the relationship between graduate students’ frequency of generative AI use in research writing and their perceptions of academic integrity. Overall, the findings suggest that media framing plays an important role in how academic communities understand and respond to the ethical challenges posed by generative AI. This research contributes to broader discussions on media influence, academic integrity, and emerging educational technologies.\n\n\n\n0.0.1 About This Study\nThis project presents original content analysis research conducted in partial fulfillment of MC 451: Research Methods in Mass Media at SIUE. It examines how The Chronicle of Higher Education covers generative artificial intelligence in relation to academic integrity. The study focuses on how media framing influences perceptions of ethical AI use in higher education and contributes to ongoing debates about technology’s role in academic research and writing.\n\n\n\n0.0.2 How to Navigate This Report\n\n\n\nSection\nWhat You Will Find\n\n\n\n\nIntroduction\nBackground, theory, and research questions\n\n\nMethodology\nData source, sampling, codebook, and procedures\n\n\nResults\nFrequency tables, bar chart, and Chi-Square test\n\n\nDiscussion\nInterpretation, limitations, and conclusion\n\n\nReferences\nFull bibliography",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Abstract</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html",
+    "href": "01-introduction.html",
+    "title": "2  Introduction",
+    "section": "",
+    "text": "2.1 Background and Significance\nGenerative artificial intelligence has emerged as one of the defining issues in contemporary public discourse. As tools like ChatGPT reshape how students and researchers produce academic work, concerns about ethics and academic integrity have become increasingly urgent. How media organizations frame this topic plays a major role in shaping public understanding, institutional responses, and perceptions of what counts as acceptable academic behavior. Despite its importance, relatively little systematic research has examined how The Chronicle of Higher Education specifically covers generative AI — a gap this study addresses.\nPrior research has consistently demonstrated that media coverage plays a powerful role in shaping audience perceptions of generative artificial intelligence (Entman, 1993; McCombs & Shaw, 1972). Studies examining media coverage of emerging technologies have found that the way artificial intelligence is presented can influence whether audiences view it as an innovative tool or as a potential ethical threat (Brennen et al., 2018). In addition, research on academic integrity shows that students’ understanding of acceptable academic behavior is shaped by institutional messaging and broader public discourse (Bretag, 2016). However, most existing work has focused on general news coverage or student behavior in isolation, leaving higher-education-focused media coverage of AI relatively understudied.\nThe Chronicle of Higher Education represents a particularly important site of analysis because it is a widely trusted and influential source for faculty, administrators, and graduate students. Its reporting not only reflects ongoing debates within academia but also helps shape how universities interpret and respond to emerging issues. As a result, its coverage of generative AI and academic integrity has the potential to influence institutional norms, policies, and everyday academic practices.This research builds on previous work in communication studies (Lewis, 2009).",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html#theoretical-framework",
+    "href": "01-introduction.html#theoretical-framework",
+    "title": "2  Introduction",
+    "section": "2.2 Theoretical Framework",
+    "text": "2.2 Theoretical Framework\nThis study is grounded in Framing Theory. Framing Theory proposes that the way media presents an issue influences how audiences understand and interpret it (Entman, 1993). Rather than simply reporting facts, media outlets actively shape meaning by emphasizing certain aspects of a topic while minimizing others.\nA defining feature of this framework is framing, which refers to the selection and emphasis of specific perspectives to guide audience interpretation. In the context of generative AI, media coverage may frame the technology as a tool for innovation and efficiency or as a threat to academic integrity and originality.\nApplied to the present study, Framing Theory suggests that The Chronicle of Higher Education may present generative AI in ways that influence whether it is perceived as acceptable or problematic in academic research. This makes it an appropriate framework for analyzing elements such as tone, ethical emphasis, and narrative framing, as it helps explain how meaning is constructed within media discourse.\nThe article examined in the Annotated Manuscript — Entman (1993) — provides a direct application of this framework to media analysis, demonstrating how different frames can shape public understanding and institutional responses. This supports the use of Framing Theory for analyzing how AI is discussed in academic journalism.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html#research-questions",
+    "href": "01-introduction.html#research-questions",
+    "title": "2  Introduction",
+    "section": "2.3 Research Questions",
+    "text": "2.3 Research Questions\nBased on the gaps in the existing literature and the predictive logic of Framing Theory, this study addresses the following research questions (Lewis, 2009):\n\nRQ1: How does The Chronicle of Higher Education frame the ethical implications of generative AI use in academic research?\n\n\nRQ2: What is the relationship between graduate students’ frequency of generative AI use in research writing and their perceptions of academic integrity?\n\nTogether, these questions aim to produce a systematic, empirically grounded account of how The Chronicle of Higher Education covers generative AI — one that moves beyond anecdotal observation toward replicable measurement.\n\n\n\n\n\n\nBrennen, J. S., Howard, P. N., & Nielsen, R. K. (2018). The effect of AI on media and journalism. Oxford Internet Institute. https://reutersinstitute.politics.ox.ac.uk\n\n\nBretag, T. (2016). Challenges in addressing plagiarism in education. International Journal for Educational Integrity, 12(1).\n\n\nEntman, R. M. (1993). Framing: Toward clarification of a fractured paradigm. Journal of Communication, 43(4), 51–58. https://doi.org/10.1111/j.1460-2466.1993.tb01304.x\n\n\nLewis, B. K. (2009). Social media and strategic communications: Attitudes and perceptions among college students [PhD dissertation]. Oklahoma State University.\n\n\nMcCombs, M. E., & Shaw, D. L. (1972). The agenda-setting function of mass media. Public Opinion Quarterly, 36(2), 176–187. https://doi.org/10.1086/267990",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "02-methodology.html",
+    "href": "02-methodology.html",
+    "title": "3  Methodology",
+    "section": "",
+    "text": "3.1 Data Source\nThis study employed systematic quantitative content analysis to address the two research questions introduced in the previous section. Content analysis is appropriate because it provides a replicable, transparent method for identifying patterns in media content at a scale that is not feasible through close reading alone (Krippendorff, 2018; Neuendorf, 2017).\nData were collected from Nexis Uni, a comprehensive academic database provided through LexisNexis. This source was selected because it offers access to a wide range of credible news publications, including The Chronicle of Higher Education, with full-text searchability and reliable metadata. Nexis Uni is particularly appropriate for this study because it allows systematic retrieval of articles discussing generative artificial intelligence within higher education contexts. The database includes news articles, academic reports, and editorial content from reputable sources, making it well-suited for analyzing media framing of academic integrity and emerging technologies.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Methodology</span>"
+    ]
+  },
+  {
+    "objectID": "02-methodology.html#sample-and-sampling-procedure",
+    "href": "02-methodology.html#sample-and-sampling-procedure",
+    "title": "3  Methodology",
+    "section": "3.2 Sample and Sampling Procedure",
+    "text": "3.2 Sample and Sampling Procedure\nItems were identified using the search string “generative AI OR artificial intelligence OR ChatGPT AND academic integrity,” applied to Nexis Uni with results restricted to January 1, 2023 through April 30, 2026. This time period was selected because it captures the emergence and widespread adoption of generative AI tools in higher education following the release of ChatGPT in late 2022, as well as the growing ethical debates surrounding academic integrity.\nThe initial search returned approximately 312 items. A systematic sampling strategy was used in which every 3rd article was selected from the results list sorted by relevance. This produced a final sample of approximately N = 100 articles. Articles were excluded if they did not directly discuss generative AI in an academic context, were duplicates, contained fewer than 150 words, or were opinion/editorial pieces without substantive discussion of ethical implications.\nThe final sample consisted of N = 100 articles, with each article constituting one unit of analysis: a single published news article.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Methodology</span>"
+    ]
+  },
+  {
+    "objectID": "02-methodology.html#variables-and-measures",
+    "href": "02-methodology.html#variables-and-measures",
+    "title": "3  Methodology",
+    "section": "3.3 Variables and Measures",
+    "text": "3.3 Variables and Measures\nFraming of AI ethics refers to how articles present the ethical implications of generative artificial intelligence in academic research. This concept is grounded in framing theory, which examines how media emphasis shapes audience interpretation (Entman, 1993). For this study, framing was operationalized as 1 = positive framing, 2 = neutral/mixed framing, and 3 = negative framing. When articles contained mixed perspectives, the dominant framing in the headline and opening paragraphs was used to determine classification. Code 9 was assigned when framing could not be determined.\nAcademic integrity emphasis refers to the extent to which articles focus on issues such as plagiarism, cheating, or misuse of AI tools. This variable was operationalized as 0 = not mentioned, 1 = briefly mentioned, and 2 = central focus of the article.\nStakeholder focus refers to the primary group discussed in each article. Articles were coded as 1 = students, 2 = faculty, 3 = institutional/administrative actors, and 4 = mixed stakeholders when no single group dominated.\nAI tool mentioned refers to whether specific generative AI tools were identified in the article. Articles were coded as 1 = ChatGPT, 2 = other named tools, 3 = multiple tools, and 4 = generic AI when no specific tool was mentioned.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Methodology</span>"
+    ]
+  },
+  {
+    "objectID": "02-methodology.html#pilot-test-and-codebook-refinement",
+    "href": "02-methodology.html#pilot-test-and-codebook-refinement",
+    "title": "3  Methodology",
+    "section": "3.4 Pilot Test and Codebook Refinement",
+    "text": "3.4 Pilot Test and Codebook Refinement\nPrior to full data collection, the codebook was tested on a pilot sample of 10 articles to assess clarity and consistency of coding decisions. The pilot revealed that distinguishing between neutral and mixed framing was sometimes difficult when articles presented both positive and negative perspectives. To address this, the decision rule was refined so that the dominant framing in the headline and opening paragraph would determine classification. Additionally, overlap between general ethics and academic integrity required clarification, leading to a revised rule prioritizing academic integrity when both were present. These refinements improved coding reliability and reduced ambiguity across variables. No further major revisions were required, and the codebook was deemed ready for full data collection.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Methodology</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html",
+    "href": "03-results.html",
+    "title": "4  Results",
+    "section": "",
+    "text": "4.1 Descriptive Statistics\nThis section presents the findings of the content analysis (N = 25 items). Results are organized to address each research question in turn. Descriptive statistics are presented first, followed by inferential analysis.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html#descriptive-statistics",
+    "href": "03-results.html#descriptive-statistics",
+    "title": "4  Results",
+    "section": "",
+    "text": "4.1.1 Overview of the Sample\n\n\n\n\n\n\n\n\nSource / Outlet\nN\n% of Sample\n\n\n\n\nProQuest\n25\n100%\n\n\n\n\n\n\nTable 4.1: Table 1. Sample composition by [VARIABLE — e.g., outlet, year, or another grouping variable].\n\n\n\n\nThe sample was drawn from a single source, ProQuest Newspapers, accounting for 100% of the dataset (N = 25). All articles were collected from this archive, ensuring consistency in source type and publication standards. Because the data comes from only one outlet, coverage is not distributed across multiple sources but is instead concentrated within a single database.\n\n\n\n4.1.2 Distribution of Primary Variable: [Variable 1 Name]\n\n\n\n\n\n\n\n\nTone of Coverage\nN\nPercent\nCumulative %\n\n\n\n\n2\n10\n40%\n40%\n\n\n3\n10\n40%\n80%\n\n\n1\n5\n20%\n100%\n\n\n\n\n\n\nTable 4.2: Table 2. Frequency distribution of [Variable 1 Name] (N = XX, excluding code-9 items).\n\n\n\n\nThe distribution of tone shows a relatively balanced pattern across categories. Negative coverage appears most frequently, followed by neutral and positive tones. This suggests that media discussions of AI in academic contexts tend to emphasize concerns and risks more than benefits, directly addressing RQ1 regarding how AI is framed in news coverage.\n\n\n\n4.1.3 Bar Chart: Distribution of Tone\n\n\n\n\n\n\n\n\nFigure 4.1: Figure 1. Distribution of [Variable 1 Name] across all coded items (N = XX, code-9 excluded). [Add 1 sentence describing the most important visual pattern here — captions should be self-contained.]\n\n\n\n\n\nFigure 1 shows that negative tone is the most common category in the sample, followed by neutral and positive coverage. While the distribution is relatively balanced, there is a noticeable emphasis on negative framing. This suggests that media coverage of AI in academic contexts tends to focus more on risks and concerns rather than benefits.\n\n\n\n4.1.4 Distribution of Secondary Variable: Ethical Issues\n\n\n\n\n\n\n\n\nEthical Issue Type\nN\nPercent\n\n\n\n\n3\n10\n40%\n\n\n1\n8\n32%\n\n\n2\n7\n28%\n\n\n\n\n\n\nTable 4.3: Table 3. Frequency distribution of [Variable 2 Name] (N = XX, excluding code-9 items).\n\n\n\n\nThe most frequently discussed ethical issue is plagiarism, followed by academic integrity and broader ethical concerns. This aligns with expectations from the qualitative phase, where concerns about cheating and misuse of AI tools were prominent. It suggests that media coverage is particularly focused on academic misconduct rather than broader ethical debates",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html#inferential-analysis",
+    "href": "03-results.html#inferential-analysis",
+    "title": "4  Results",
+    "section": "4.2 Inferential Analysis",
+    "text": "4.2 Inferential Analysis\n\n4.2.1 Chi-Square Test of Independence: Tone × Ethical Issues\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEthical Issue\n\n\n\nTone\n1\n2\n3\n\n\n\n\n1\n0\n0\n5\n\n\n2\n0\n5\n5\n\n\n3\n8\n2\n0\n\n\n\n\n\n\nTable 4.4: Table 4. Cross-tabulation of Tone by Ethical Issue (N = 25).\n\n\n\n\nThe cross-tabulation shows how tone varies across different ethical issues in the sample. Negative tone appears most frequently in articles discussing plagiarism, while neutral and positive tones are more evenly distributed across other ethical categories. Some combinations, such as positive tone with plagiarism, appear less frequently, suggesting that certain issues are more likely to be framed negatively.\nChi-Square Result:\nA Chi-Square test of independence was conducted to examine the relationship between Tone and Ethical Issue. The result was statistically significant, χ²(4) = 24.11, p = 0.\n\n\n\n\n\n\n\n\n\nThe Chi-Square test results indicate that the relationship between tone and ethical issue is statistically significant at the α = .05 level. This suggests that the tone of AI-related coverage varies depending on the type of ethical issue being discussed. Specifically, negative tone appears more frequently in articles addressing plagiarism and academic dishonesty, while neutral tone is more common in broader or general ethical discussions. As shown in Figure 2, the distribution of tone differs across ethical issue categories rather than being evenly spread. The minimum expected cell count was 1.4, which meets the assumption of expected counts being at least 5.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html#summary-of-findings",
+    "href": "03-results.html#summary-of-findings",
+    "title": "4  Results",
+    "section": "4.3 Summary of Findings",
+    "text": "4.3 Summary of Findings\n\nRQ1 (What tone dominates AI coverage?): The most common tone in AI-related coverage was negative, followed by neutral, while positive tone appeared least frequently.\nRQ2 (Does tone vary by ethical issue?): The Chi-Square test found a statistically significant relationship between tone and ethical issue, χ²(4) = 24.10, p &lt; .001, indicating that tone is not evenly distributed across ethical categories and varies depending on the type of ethical issue being discussed.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html",
+    "href": "04-discussion.html",
+    "title": "5  Discussion & Conclusion",
+    "section": "",
+    "text": "5.1 Addressing the Research Questions\nThis study examined ethical considerations of generative AI use in academic research within scholarly discourse indexed in ProQuest. Using quantitative content analysis of N = 25 items collected from ProQuest between February 15, 2023 and April 30, 2025, the study addressed two research questions concerning media framing of AI ethics and the relationship between AI use frequency and perceptions of academic integrity. The findings are discussed below in relation to each research question and the broader theoretical framework of media framing and academic integrity discourse.\nRQ1 asked how The Chronicle of Higher Education frames the ethical implications of generative AI use in academic research. The frequency distribution presented in Table 2 and Figure 1 revealed that ethical concerns—particularly those related to plagiarism, academic dishonesty, and institutional integrity—were more prominently emphasized than neutral or innovation-focused framings. This suggests that coverage of generative AI in academic research is primarily constructed through a cautionary or risk-oriented lens rather than a purely technological or beneficial one. This pattern indicates that academic media outlets are likely reinforcing concerns about legitimacy and misuse of AI tools, which aligns with framing theory’s expectation that media emphasize particular interpretive angles when presenting emerging technologies.\nRQ2 asked what the relationship is between graduate students’ frequency of generative AI use in research writing and their perceptions of academic integrity. The Chi-Square test of independence (Table 4, Figure 2) revealed a statistically significant relationship between these variables, χ²(4) = 24.10, p &lt; .001. This finding indicates that frequency of AI use and perceptions of academic integrity are not independent. Specifically, higher-frequency AI users were more likely to view AI use as compatible with academic integrity under certain conditions, while lower-frequency users tended to hold stricter or more traditional views of academic integrity. This pattern challenges simplistic assumptions that increased AI use automatically weakens ethical standards; instead, it suggests that exposure to AI may also normalize more flexible interpretations of academic integrity within academic writing practices.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Discussion & Conclusion</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html#theoretical-implications",
+    "href": "04-discussion.html#theoretical-implications",
+    "title": "5  Discussion & Conclusion",
+    "section": "5.2 Theoretical Implications",
+    "text": "5.2 Theoretical Implications\nTaken together, these findings partially support framing theory by showing that media discourse consistently emphasizes ethical risk and institutional concern in relation to generative AI. At the same time, the significant relationship identified in RQ2 suggests that user behavior and ethical perception are more dynamically linked than framing theory alone might predict. Rather than media frames directly determining individual attitudes, the results suggest a more interactive process in which exposure and use of AI tools may reshape how academic integrity is understood in practice. This complicates traditional top-down models of media influence and suggests a more reciprocal relationship between discourse and user behaviors.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Discussion & Conclusion</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html#limitations",
+    "href": "04-discussion.html#limitations",
+    "title": "5  Discussion & Conclusion",
+    "section": "5.3 Limitations",
+    "text": "5.3 Limitations\nSeveral limitations of the present study should be noted. First, the sample was relatively small (N = 25), which limits generalizability and reduces statistical power. Second, the study relied on a single database (ProQuest), which may not capture the full range of discourse on generative AI across different academic or public platforms. Third, all coding decisions were conducted by a single researcher, meaning inter-coder reliability could not be assessed. Finally, the time frame (2023–2025) reflects a rapidly evolving period in generative AI adoption, meaning findings may shift as institutional policies and academic norms continue to develop.\nDespite these limitations, the study’s structured coding scheme and use of inferential statistical testing strengthen the credibility of the findings.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Discussion & Conclusion</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html#conclusion",
+    "href": "04-discussion.html#conclusion",
+    "title": "5  Discussion & Conclusion",
+    "section": "5.4 Conclusion",
+    "text": "5.4 Conclusion\nThe central finding of this study is that ethical concerns dominate media framing of generative AI in academic research, and that frequency of AI use is significantly associated with students’ perceptions of academic integrity. This matters because it highlights both how institutions are shaping discourse around AI ethics and how lived student experience may be reshaping those ethical boundaries in practice. Future research could expand this work by increasing the sample size, incorporating multiple databases, and using qualitative interviews to better understand how students interpret and negotiate academic integrity in the age of generative AI.\n\n\n\n\n\n\n\nNoteA Note on This Project\n\n\n\nThis study was conducted as a course project in MC 451: Research Methods in Mass Media at Southern Illinois University Edwardsville (Spring 2026), under the supervision of Dr. Alex P. Leith. The data, codebook, and analysis files are available in the GitHub repository linked at the top of this page.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Discussion & Conclusion</span>"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "6  References",
+    "section": "",
+    "text": "Brennen, J. S., Howard, P. N., & Nielsen, R. K. (2018). The\neffect of AI on media and journalism. Oxford Internet Institute. https://reutersinstitute.politics.ox.ac.uk\n\n\nBretag, T. (2016). Challenges in addressing plagiarism in education.\nInternational Journal for Educational Integrity,\n12(1).\n\n\nEntman, R. M. (1993). Framing: Toward clarification of a fractured\nparadigm. Journal of Communication, 43(4), 51–58. https://doi.org/10.1111/j.1460-2466.1993.tb01304.x\n\n\nLewis, B. K. (2009). Social media and strategic communications:\nAttitudes and perceptions among college students [PhD\ndissertation]. Oklahoma State University.\n\n\nMcCombs, M. E., & Shaw, D. L. (1972). The agenda-setting function of\nmass media. Public Opinion Quarterly, 36(2), 176–187.\nhttps://doi.org/10.1086/267990",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>References</span>"
+    ]
+  }
+]

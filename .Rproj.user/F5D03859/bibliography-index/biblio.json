@@ -1,0 +1,129 @@
+{
+    "sources": [
+        {
+            "author": [
+                {
+                    "family": "Lewis",
+                    "given": "Bobbi Kay"
+                }
+            ],
+            "genre": "PhD dissertation",
+            "id": "Lewis2009",
+            "issued": {
+                "date-parts": [
+                    [
+                        2009
+                    ]
+                ]
+            },
+            "publisher": "Oklahoma State University",
+            "publisher-place": "Stillwater, Oklahoma",
+            "title": "Social media and strategic communications: Attitudes and perceptions among college students",
+            "title-short": "Social media and strategic communications",
+            "type": "thesis"
+        },
+        {
+            "DOI": "10.1086/267990",
+            "author": [
+                {
+                    "family": "McCombs",
+                    "given": "Maxwell E."
+                },
+                {
+                    "family": "Shaw",
+                    "given": "Donald L."
+                }
+            ],
+            "container-title": "Public Opinion Quarterly",
+            "id": "McCombs1972",
+            "issue": "2",
+            "issued": {
+                "date-parts": [
+                    [
+                        1972
+                    ]
+                ]
+            },
+            "page": "176-187",
+            "title": "The agenda-setting function of mass media",
+            "type": "article-journal",
+            "volume": "36"
+        },
+        {
+            "DOI": "10.1111/j.1460-2466.1993.tb01304.x",
+            "author": [
+                {
+                    "family": "Entman",
+                    "given": "Robert M."
+                }
+            ],
+            "container-title": "Journal of Communication",
+            "id": "Entman1993",
+            "issue": "4",
+            "issued": {
+                "date-parts": [
+                    [
+                        1993
+                    ]
+                ]
+            },
+            "page": "51-58",
+            "title": "Framing: Toward clarification of a fractured paradigm",
+            "title-short": "Framing",
+            "type": "article-journal",
+            "volume": "43"
+        },
+        {
+            "URL": "https://reutersinstitute.politics.ox.ac.uk",
+            "author": [
+                {
+                    "family": "Brennen",
+                    "given": "J. Scott"
+                },
+                {
+                    "family": "Howard",
+                    "given": "Philip N."
+                },
+                {
+                    "family": "Nielsen",
+                    "given": "Rasmus Kleis"
+                }
+            ],
+            "id": "Brennen2018",
+            "issued": {
+                "date-parts": [
+                    [
+                        2018
+                    ]
+                ]
+            },
+            "publisher": "Oxford Internet Institute",
+            "title": "The effect of AI on media and journalism",
+            "type": "report"
+        },
+        {
+            "author": [
+                {
+                    "family": "Bretag",
+                    "given": "Tracey"
+                }
+            ],
+            "container-title": "International Journal for Educational Integrity",
+            "id": "Bretag2016",
+            "issue": "1",
+            "issued": {
+                "date-parts": [
+                    [
+                        2016
+                    ]
+                ]
+            },
+            "title": "Challenges in addressing plagiarism in education",
+            "type": "article-journal",
+            "volume": "12"
+        }
+    ],
+    "project_biblios": [
+        "references.bib"
+    ]
+}

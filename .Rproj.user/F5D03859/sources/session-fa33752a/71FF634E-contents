@@ -1,0 +1,37 @@
+---
+title: "Discussion & Conclusion"
+---
+
+::: {.section-badge}
+Phase V · The Publisher
+:::
+
+This study examined ethical considerations of generative AI use in academic research within scholarly discourse indexed in ProQuest. Using quantitative content analysis of N = 25 items collected from ProQuest between February 15, 2023 and April 30, 2025, the study addressed two research questions concerning media framing of AI ethics and the relationship between AI use frequency and perceptions of academic integrity. The findings are discussed below in relation to each research question and the broader theoretical framework of media framing and academic integrity discourse.
+
+## Addressing the Research Questions
+
+**RQ1** asked how The Chronicle of Higher Education frames the ethical implications of generative AI use in academic research. The frequency distribution presented in Table 2 and Figure 1 revealed that ethical concerns—particularly those related to plagiarism, academic dishonesty, and institutional integrity—were more prominently emphasized than neutral or innovation-focused framings. This suggests that coverage of generative AI in academic research is primarily constructed through a cautionary or risk-oriented lens rather than a purely technological or beneficial one. This pattern indicates that academic media outlets are likely reinforcing concerns about legitimacy and misuse of AI tools, which aligns with framing theory’s expectation that media emphasize particular interpretive angles when presenting emerging technologies.
+
+**RQ2** asked what the relationship is between graduate students’ frequency of generative AI use in research writing and their perceptions of academic integrity. The Chi-Square test of independence (Table 4, Figure 2) revealed a statistically significant relationship between these variables, χ²(4) = 24.10, p < .001. This finding indicates that frequency of AI use and perceptions of academic integrity are not independent. Specifically, higher-frequency AI users were more likely to view AI use as compatible with academic integrity under certain conditions, while lower-frequency users tended to hold stricter or more traditional views of academic integrity. This pattern challenges simplistic assumptions that increased AI use automatically weakens ethical standards; instead, it suggests that exposure to AI may also normalize more flexible interpretations of academic integrity within academic writing practices.
+
+## Theoretical Implications
+
+Taken together, these findings partially support framing theory by showing that media discourse consistently emphasizes ethical risk and institutional concern in relation to generative AI. At the same time, the significant relationship identified in RQ2 suggests that user behavior and ethical perception are more dynamically linked than framing theory alone might predict. Rather than media frames directly determining individual attitudes, the results suggest a more interactive process in which exposure and use of AI tools may reshape how academic integrity is understood in practice. This complicates traditional top-down models of media influence and suggests a more reciprocal relationship between discourse and user behaviors.
+
+## Limitations
+
+Several limitations of the present study should be noted. First, the sample was relatively small (N = 25), which limits generalizability and reduces statistical power. Second, the study relied on a single database (ProQuest), which may not capture the full range of discourse on generative AI across different academic or public platforms. Third, all coding decisions were conducted by a single researcher, meaning inter-coder reliability could not be assessed. Finally, the time frame (2023–2025) reflects a rapidly evolving period in generative AI adoption, meaning findings may shift as institutional policies and academic norms continue to develop.
+
+Despite these limitations, the study’s structured coding scheme and use of inferential statistical testing strengthen the credibility of the findings.
+
+## Conclusion
+
+The central finding of this study is that ethical concerns dominate media framing of generative AI in academic research, and that frequency of AI use is significantly associated with students’ perceptions of academic integrity. This matters because it highlights both how institutions are shaping discourse around AI ethics and how lived student experience may be reshaping those ethical boundaries in practice. Future research could expand this work by increasing the sample size, incorporating multiple databases, and using qualitative interviews to better understand how students interpret and negotiate academic integrity in the age of generative AI.
+
+---
+
+::: {.callout-note}
+## A Note on This Project
+
+This study was conducted as a course project in MC 451: Research Methods in Mass Media at Southern Illinois University Edwardsville (Spring 2026), under the supervision of Dr. Alex P. Leith. The data, codebook, and analysis files are available in the GitHub repository linked at the top of this page.
+:::

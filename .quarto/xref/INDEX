@@ -1,0 +1,20 @@
+{
+  "index.qmd": {
+    "index.html": "83c011cd"
+  },
+  "01-introduction.qmd": {
+    "01-introduction.html": "4c5b20a4"
+  },
+  "02-methodology.qmd": {
+    "02-methodology.html": "926dfcbe"
+  },
+  "03-results.qmd": {
+    "03-results.html": "1397c39b"
+  },
+  "04-discussion.qmd": {
+    "04-discussion.html": "5e355dbe"
+  },
+  "references.qmd": {
+    "references.html": "f54ff576"
+  }
+}

@@ -1,0 +1,40 @@
+---
+title: "Methodology"
+---
+
+::: {.section-badge}
+Phase II–III · The Architect & Builder
+:::
+
+This study employed systematic quantitative content analysis to address the two research questions introduced in the previous section. Content analysis is appropriate because it provides a replicable, transparent method for identifying patterns in media content at a scale that is not feasible through close reading alone (Krippendorff, 2018; Neuendorf, 2017).
+
+
+## Data Source
+
+Data were collected from Nexis Uni, a comprehensive academic database provided through LexisNexis. This source was selected because it offers access to a wide range of credible news publications, including *The Chronicle of Higher Education*, with full-text searchability and reliable metadata. Nexis Uni is particularly appropriate for this study because it allows systematic retrieval of articles discussing generative artificial intelligence within higher education contexts. The database includes news articles, academic reports, and editorial content from reputable sources, making it well-suited for analyzing media framing of academic integrity and emerging technologies.
+
+
+## Sample and Sampling Procedure
+
+Items were identified using the search string “generative AI OR artificial intelligence OR ChatGPT AND academic integrity,” applied to Nexis Uni with results restricted to January 1, 2023 through April 30, 2026. This time period was selected because it captures the emergence and widespread adoption of generative AI tools in higher education following the release of ChatGPT in late 2022, as well as the growing ethical debates surrounding academic integrity.
+
+The initial search returned approximately 312 items. A systematic sampling strategy was used in which every 3rd article was selected from the results list sorted by relevance. This produced a final sample of approximately N = 100 articles. Articles were excluded if they did not directly discuss generative AI in an academic context, were duplicates, contained fewer than 150 words, or were opinion/editorial pieces without substantive discussion of ethical implications.
+
+The final sample consisted of N = 100 articles, with each article constituting one unit of analysis: a single published news article.
+
+
+## Variables and Measures
+
+
+**Framing of AI ethics** refers to how articles present the ethical implications of generative artificial intelligence in academic research. This concept is grounded in framing theory, which examines how media emphasis shapes audience interpretation (Entman, 1993). For this study, framing was operationalized as 1 = positive framing, 2 = neutral/mixed framing, and 3 = negative framing. When articles contained mixed perspectives, the dominant framing in the headline and opening paragraphs was used to determine classification. Code 9 was assigned when framing could not be determined.
+
+**Academic integrity emphasis** refers to the extent to which articles focus on issues such as plagiarism, cheating, or misuse of AI tools. This variable was operationalized as 0 = not mentioned, 1 = briefly mentioned, and 2 = central focus of the article.
+
+**Stakeholder focus** refers to the primary group discussed in each article. Articles were coded as 1 = students, 2 = faculty, 3 = institutional/administrative actors, and 4 = mixed stakeholders when no single group dominated.
+
+**AI tool mentioned** refers to whether specific generative AI tools were identified in the article. Articles were coded as 1 = ChatGPT, 2 = other named tools, 3 = multiple tools, and 4 = generic AI when no specific tool was mentioned.
+
+
+## Pilot Test and Codebook Refinement
+
+Prior to full data collection, the codebook was tested on a pilot sample of 10 articles to assess clarity and consistency of coding decisions. The pilot revealed that distinguishing between neutral and mixed framing was sometimes difficult when articles presented both positive and negative perspectives. To address this, the decision rule was refined so that the dominant framing in the headline and opening paragraph would determine classification. Additionally, overlap between general ethics and academic integrity required clarification, leading to a revised rule prioritizing academic integrity when both were present. These refinements improved coding reliability and reduced ambiguity across variables. No further major revisions were required, and the codebook was deemed ready for full data collection.

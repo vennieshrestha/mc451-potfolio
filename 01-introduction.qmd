@@ -1,0 +1,36 @@
+---
+title: "Introduction"
+---
+
+
+::: {.section-badge}
+Phase I · The Journalist
+:::
+
+Generative artificial intelligence has emerged as one of the defining issues in contemporary public discourse. As tools like ChatGPT reshape how students and researchers produce academic work, concerns about ethics and academic integrity have become increasingly urgent. How media organizations frame this topic plays a major role in shaping public understanding, institutional responses, and perceptions of what counts as acceptable academic behavior. Despite its importance, relatively little systematic research has examined how *The Chronicle of Higher Education* specifically covers generative AI — a gap this study addresses.
+
+## Background and Significance
+
+Prior research has consistently demonstrated that media coverage plays a powerful role in shaping audience perceptions of generative artificial intelligence [@McCombs1972; @Entman1993]. Studies examining media coverage of emerging technologies have found that the way artificial intelligence is presented can influence whether audiences view it as an innovative tool or as a potential ethical threat [@Brennen2018]. In addition, research on academic integrity shows that students’ understanding of acceptable academic behavior is shaped by institutional messaging and broader public discourse [@Bretag2016]. However, most existing work has focused on general news coverage or student behavior in isolation, leaving higher-education-focused media coverage of AI relatively understudied.
+
+The Chronicle of Higher Education represents a particularly important site of analysis because it is a widely trusted and influential source for faculty, administrators, and graduate students. Its reporting not only reflects ongoing debates within academia but also helps shape how universities interpret and respond to emerging issues. As a result, its coverage of generative AI and academic integrity has the potential to influence institutional norms, policies, and everyday academic practices.This research builds on previous work in communication studies [@Lewis2009].
+
+## Theoretical Framework
+
+This study is grounded in Framing Theory. Framing Theory proposes that the way media presents an issue influences how audiences understand and interpret it [@Entman1993]. Rather than simply reporting facts, media outlets actively shape meaning by emphasizing certain aspects of a topic while minimizing others.
+
+A defining feature of this framework is framing, which refers to the selection and emphasis of specific perspectives to guide audience interpretation. In the context of generative AI, media coverage may frame the technology as a tool for innovation and efficiency or as a threat to academic integrity and originality.
+
+Applied to the present study, Framing Theory suggests that The Chronicle of Higher Education may present generative AI in ways that influence whether it is perceived as acceptable or problematic in academic research. This makes it an appropriate framework for analyzing elements such as tone, ethical emphasis, and narrative framing, as it helps explain how meaning is constructed within media discourse.
+
+The article examined in the Annotated Manuscript — Entman (1993) — provides a direct application of this framework to media analysis, demonstrating how different frames can shape public understanding and institutional responses. This supports the use of Framing Theory for analyzing how AI is discussed in academic journalism.
+
+## Research Questions
+
+Based on the gaps in the existing literature and the predictive logic of Framing Theory, this study addresses the following research questions [@Lewis2009]:
+
+> **RQ1:** How does The Chronicle of Higher Education frame the ethical implications of generative AI use in academic research?
+
+> **RQ2:** What is the relationship between graduate students’ frequency of generative AI use in research writing and their perceptions of academic integrity?
+
+Together, these questions aim to produce a systematic, empirically grounded account of how The Chronicle of Higher Education covers generative AI — one that moves beyond anecdotal observation toward replicable measurement.

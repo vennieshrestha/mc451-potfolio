@@ -1,0 +1,40 @@
+---
+title: "Abstract"
+---
+
+::: {.section-badge}
+MC 451 · Research Methods in Mass Media · Spring 2026
+:::
+
+**Author:** Vennie Shrestha 
+**Instructor:** Dr. Alex P. Leith  
+**Institution:** Southern Illinois University Edwardsville  
+**Date:** May 2026  
+
+---
+
+::: {.abstract-box}
+**Abstract**
+
+This study examines how The Chronicle of Higher Education frames the ethical implications of generative artificial intelligence in academic research. As AI tools like ChatGPT become increasingly integrated into higher education, concerns about academic integrity and appropriate use have become central to institutional and scholarly discussions. Using Framing Theory, this study analyzes how media coverage shapes interpretations of generative AI within academic contexts. The study also explores the relationship between graduate students’ frequency of generative AI use in research writing and their perceptions of academic integrity. Overall, the findings suggest that media framing plays an important role in how academic communities understand and respond to the ethical challenges posed by generative AI. This research contributes to broader discussions on media influence, academic integrity, and emerging educational technologies.
+:::
+
+---
+
+### About This Study
+
+This project presents original content analysis research conducted in partial fulfillment of MC 451: Research Methods in Mass Media at SIUE. It examines how The Chronicle of Higher Education covers generative artificial intelligence in relation to academic integrity. The study focuses on how media framing influences perceptions of ethical AI use in higher education and contributes to ongoing debates about technology’s role in academic research and writing.
+
+---
+
+### How to Navigate This Report
+
+| Section | What You Will Find |
+|---|---|
+| [Introduction](01-introduction.qmd) | Background, theory, and research questions |
+| [Methodology](02-methodology.qmd) | Data source, sampling, codebook, and procedures |
+| [Results](03-results.qmd) | Frequency tables, bar chart, and Chi-Square test |
+| [Discussion](04-discussion.qmd) | Interpretation, limitations, and conclusion |
+| [References](references.qmd) | Full bibliography |
+
+---
